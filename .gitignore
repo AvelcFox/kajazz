@@ -1,0 +1,11 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Large installers / binaries
+*.exe
